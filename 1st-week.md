@@ -52,7 +52,7 @@
     1. Player Controller (Script) を無効にする
     2. Photon View コンポーネントを追加する
     3. Photon Transform View コンポーネントを追加する
-    4. Photon View の Observed Components に同じオブジェクトの Photon Animator View コンポーネントをドラッグ＆ドロップして追加する
+    4. Photon View の Observed Components に同じオブジェクトの Photon Transform View コンポーネントをドラッグ＆ドロップして追加する
     5. Prefab 設定の Apply ボタンをクリックしてシーン上での設定変更をプレハブに反映させる
     6. プレハブ /Assets/Resources/PlayerPrefab に設定が反映されていることを確認する
 1. シーン上の PlayerPrefab を無効にするか削除する
