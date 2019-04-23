@@ -67,6 +67,22 @@
     1. Photon View の Observed Components に Photon Animator View を追加する
 1. ビルドして、複数のアプリを起動したり Unity Editor からも実行してアニメーションが同期されることを確認する
 
+## 解説
+1. Network Manager では以下のことをやっている。
+    1. サーバーに接続する (Connect)
+    1. マスターサーバーへ接続する
+    1. ロビーに入る (Join Lobby)
+    1. ランダムな部屋に入る (Join Random Room)
+    1. 部屋に入れたらゲーム開始/部屋に入れなかったら、新しい部屋を作って (Create Room) 入室し、ゲーム開始
+1. Photon View コンポーネントでは何をクライアント間で同期させるのか設定する
+    1. Photon Transform View コンポーネントで Transform を同期させられる
+    1. Photon Animator View コンポーネントで Animator（のパラメーター）を同期させられる
+    1. Photon View コンポーネントの Observed Component 追加することで、どのオブジェクトのどのコンポーネントを同期するのかを
+
+参考
+
+- [MonoBehaviourPunCallbacks Class Reference](https://doc-api.photonengine.com/en/pun/v2/class_photon_1_1_pun_1_1_mono_behaviour_pun_callbacks.html)
+
 # 学習リソース
 - [Software Design 2018.8 特集 スマホゲームはなぜ動く？](https://gihyo.jp/magazine/SD/archive/2018/201808)
 - [Photon Unity Networking チュートリアル](https://doc.photonengine.com/ja-jp/pun/current/demos-and-tutorials/pun-basics-tutorial/intro)
