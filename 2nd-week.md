@@ -19,6 +19,8 @@ node.js の実行環境をセットアップする
     - res.end('port: ' + res.connection.localPort);
 2. デバッグ実行して結果が変わることを確認する
 
+※日本語を文字化けさせずに出力するには、ファイルを UTF-8 で保存する必要がある
+
 # Glitch のアカウントを作る
 1. https://glitch.com/ にブラウザでアクセスする
 1. 右上の "Sign in" ボタンをクリックする
@@ -35,3 +37,29 @@ Glitch を使えば「パブリックに公開された node.js のページを�
 - server.js の意味
 - リクエスト・レスポンス
 - クライアント/サーバーでやり取りされているデータはどんなものか
+
+# サンプルを実行する
+1. [node sample bbs.zip](https://github.com/dsuz/2019-1st-term-network-game-development/raw/f3d68a1ca0dded75f25bcfc7e4ed521e5906b8ba/Files/node%20sample%20bbs.zip) をダウンロードして展開し、プロジェクトにインポートする
+2. スタートアップ ファイルを bbs.zip に切り替える
+3. 実行する
+4. 書き込んだら結果に反映されることを確認する
+    - 複数のブラウザを同時起動して確認すること
+
+課題
+
+1. 書き込みの内容は「書き込んだ文字列」だけだが、それが書き込まれた日時を表示する機能を追加する
+    - 日時のフォーマットは何でもよい
+1. サンプルプログラムを Glitch 上で動かす
+    - サンプルは待受開始を localhost で行うが、それを書き換える必要がある
+
+# ツールのインストール
+
+今後使うツールをインストールしておく。
+
+- Fiddler (https://www.telerik.com/fiddler)
+
+# 参考
+
+- [【ターゲット別】入門から始める！Node.jsが学習できるサイト10選](https://techacademy.jp/magazine/16063)
+
+他、「node.js 入門」で検索して出てくるサイトなどを見ておくとよい。
