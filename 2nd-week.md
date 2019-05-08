@@ -40,7 +40,7 @@ Glitch を使えば「パブリックに公開された node.js のページを�
 
 # サンプルを実行する
 1. [node sample bbs.zip](https://github.com/dsuz/2019-1st-term-network-game-development/raw/f3d68a1ca0dded75f25bcfc7e4ed521e5906b8ba/Files/node%20sample%20bbs.zip) をダウンロードして展開し、プロジェクトにインポートする
-2. スタートアップ ファイルを bbs.zip に切り替える
+2. スタートアップ ファイルを bbs.js に切り替える
 3. 実行する
 4. 書き込んだら結果に反映されることを確認する
     - 複数のブラウザを同時起動して確認すること
