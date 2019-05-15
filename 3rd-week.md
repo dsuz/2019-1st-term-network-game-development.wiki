@@ -8,6 +8,7 @@
 1. [ejsApp.zip](https://github.com/dsuz/2019-1st-term-network-game-development/raw/master/Files/ejsApp.zip) をダウンロードして展開し、展開したファイルをプロジェクトにインポートする
 1. npm に ejs を追加する
     - "ejs" で検索してもなぜかヒットしないので、"template" などで検索して追加する
+1. server.js をスタートアップ ファイルに設定する
 1. 実行してブラウザで結果を確認する
 
 ## 説明
