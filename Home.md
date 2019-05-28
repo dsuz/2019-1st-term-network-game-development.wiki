@@ -4,3 +4,4 @@
 * [[4th week]] Express をインストールし、これを使って Web アプリケーションを作る
 * [[5th week]] データベースを使った Web アプリケーションを作る
 * [[6th week]] 作った Web アプリケーションを公開する
+* [[extra]] JavaScript の練習
