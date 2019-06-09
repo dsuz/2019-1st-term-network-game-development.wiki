@@ -13,7 +13,7 @@ Heroku にアプリケーションを配置するには、Heroku が用意した
 1. Git for Windows がインストールされているか確認する
    - コマンドプロンプトを起動して git コマンドを実行してみて、コマンドが実行できればインストールされている
    - インストールされていない場合は https://gitforwindows.org/ からダウンロードしてインストールする
-2. Heroku](https://jp.heroku.com/) にアカウントを作る
+2. [Heroku](https://jp.heroku.com/) にアカウントを作る
 3. Dashboard から Create new app をクリックしてアプリケーションを作る
 4. アプリケーションの Deploy の設定から Heroku CLI のダウンロードリンクを探し、ダウンロードしてインストールする
 5. コマンドプロンプトから以下のコマンドを実行していく
