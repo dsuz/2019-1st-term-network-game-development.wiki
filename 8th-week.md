@@ -16,20 +16,19 @@
 3. 以下のテーブルをデータベースに作る
 
    - ```sql
-     CREATE TABLE public.messages
-     (
-         id integer NOT NULL,
-         message text COLLATE pg_catalog."default",
-         "timestamp" timestamp with time zone,
-         CONSTRAINT messages_pkey PRIMARY KEY (id)
-     )
-     WITH (
-         OIDS = FALSE
-     )
-     TABLESPACE pg_default;
-     
-     ALTER TABLE public.messages
-         OWNER to postgres;
+        CREATE TABLE public.ranking
+        (
+                score integer NOT NULL,
+                "timestamp" timestamp with time zone NOT NULL,
+                name character(20) COLLATE pg_catalog."default"
+        )
+        WITH (
+                OIDS = FALSE
+        )
+        TABLESPACE pg_default;
+        
+        ALTER TABLE public.ranking
+                OWNER to postgres;
      ```
 
 4. Visual Studio プロジェクトのプロパティから環境変数に以下を設定する
