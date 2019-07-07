@@ -6,7 +6,7 @@
 * [[6th week]] 作った Web アプリケーションを公開する
 * [[7th week]] HTTP プロトコル
 * [[8th week]] Web API その1
-* [[9th week]] クライアントの作成 その1
+* [[9th week]] ターンベースゲーム その1
 * [[10th week]] デバッグ・トラブルシュート
 * [[11th week]] データベース サーバー
 * [[12th week]] Web API その2
