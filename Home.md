@@ -7,8 +7,8 @@
 * [[7th week]] HTTP プロトコル
 * [[8th week]] Web API その1
 * [[9th week]] ターンベースゲーム その1
-* [[10th week]] 位置情報を交換するゲーム
-* [[11th week]] データベース サーバー
-* [[12th week]] Web API その2
-* [[13th week]] クライアントの作成 その2
+* [[10th week]] 位置情報を交換するゲーム その1
+* [[11th week]] ターンベースゲーム その2
+* [[12th week]] 位置情報を交換するゲーム その2
+* [[13th week]] 
 * [[extra]] JavaScript の練習
