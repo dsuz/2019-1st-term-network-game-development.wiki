@@ -18,7 +18,8 @@
 # アプリケーションのログを表示する
 
 1. [マニュアル - ログファイル](https://docs.unity3d.com/ja/current/Manual/LogFiles.html)を参照し、「ビルドしたアプリケーションのログ ファイル」を特定し、開いて中身を確認する
-2. [Tail](https://www.vector.co.jp/soft/dl/winnt/util/se241763.html) 等を使ってログを監視する
+2. PowerShell で以下のコマンドを使い、ログを監視する
+   - ```Get-Content <ファイル名> -wait  -tail  0```
    - tail は linux では標準だが、Windows ではツールをインストールしたりひと手間かかる
 3. ビルドしたアプリのログを確認する方法を知っておくこと
 
