@@ -20,6 +20,7 @@
 1. [マニュアル - ログファイル](https://docs.unity3d.com/ja/current/Manual/LogFiles.html)を参照し、「ビルドしたアプリケーションのログ ファイル」を特定し、開いて中身を確認する
 2. PowerShell で以下のコマンドを使い、ログを監視する
    - ```Get-Content <ファイル名> -wait  -tail  0```
+   - 参照: [Get-Content + tail](https://www.google.com/search?q=PowerShell+"Get-Content"+"tail")
    - tail は linux では標準だが、Windows ではツールをインストールしたりひと手間かかる
 3. ビルドしたアプリのログを確認する方法を知っておくこと
 
