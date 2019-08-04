@@ -7,7 +7,7 @@
 # プロジェクトをセットアップする
 
 1. Visual Studio で javascript - Node.js - Basic Node.js Express 4 Application のテンプレートを使って新しいプロジェクトを作る
-2. [TurnBased_Files.zip](https://github.com/dsuz/network-game-dev-2019-2nd-term/raw/master/Files/TurnBased_Files.zip) をダウンロードして展開し、新しく作ったプロジェクトに上書きする
+2. [turn_based_server.zip](https://github.com/dsuz/network-game-dev-2019-2nd-term/raw/master/Files/turn_based_server.zip) をダウンロードして展開し、新しく作ったプロジェクトに上書きする
 3. npm で missing になっているライブラリがあったら再読み込みする
 4. デバッグ時のブラウザの起動はなくてよい（プロジェクトプロパティで設定できる）
    - 今回は Fiddler をクライアントとして使う
