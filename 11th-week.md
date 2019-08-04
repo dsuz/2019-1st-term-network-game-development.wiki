@@ -35,22 +35,42 @@
 1. サーバーを起動する
 2. Fiddler をクライアントとして使い、以下のリクエストを行う
    1. 最初に部屋を作る
+      - Request のメソッドは POST を選ぶ
       - URL: http://localhost:1337/room
-      - Header: Content-Type: application/x-www-form-urlencoded を追加する
-      - Body: playerId=1
+      - Header に以下の項目を追加する
+          - Content-Type: application/x-www-form-urlencoded
+      - Body に以下を設定する
+          - playerId=1
    2. 部屋に join する→ゲーム開始
+      - Request のメソッドは POST を選ぶ
       - URL: http://localhost:1337/room
-      - Header: Content-Type: application/x-www-form-urlencoded を追加する
-      - Body: playerId=2
+      - Header に以下の項目を追加する
+          - Content-Type: application/x-www-form-urlencoded
+      - Body に以下を設定する
+          - playerId=2
    3. 石を置く (playerId: 1)
+      - Request のメソッドは POST を選ぶ
       - URL: http://localhost:1337/game
-      - Header: Content-Type: application/x-www-form-urlencoded を追加する
-      - roomId=1&playerId=1&x=1&y=1
+      - Header に以下の項目を追加する
+          - Content-Type: application/x-www-form-urlencoded
+      - Body に以下を設定する
+          - roomId=1&playerId=1&x=1&y=1
    4. 石を置く (playerId: 2)
+      - Request のメソッドは POST を選ぶ
       - URL: http://localhost:1337/game
-      - Header: Content-Type: application/x-www-form-urlencoded を追加する
-      - roomId=1&playerId=2&x=0&y=0
-   5. 以下石を置いていく
+      - Header に以下の項目を追加する
+          - Content-Type: application/x-www-form-urlencoded
+      - Body に以下を設定する
+          - roomId=1&playerId=2&x=0&y=0
+   5. ゲームの状態を確認する
+      - Request のメソッドは POST を選ぶ
+      - URL: http://localhost:1337/game
+      - Header に以下の項目を追加する
+          - Content-Type: application/x-www-form-urlencoded
+      - Body に以下を設定する
+          - roomId=1&playerId=1
+          - または roomId=1&playerId=2
+   6. 以下石を置いていく（Fiddler の History 機能をうまく使おう）
 3. 上記の操作を「node.js のコンソール」や「Fiddler のトレースデータ」を見ながら行い、操作とデータを関連付けてみていくこと
 
 # 補足説明
