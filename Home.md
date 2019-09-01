@@ -6,9 +6,9 @@
 * [[6th week]] 作った Web アプリケーションを公開する
 * [[7th week]] HTTP プロトコル
 * [[8th week]] Web API その1
-* [[9th week]] ターンベースゲーム その1
+* [[9th week]] ターンベースゲーム その1 (Photon)
 * [[10th week]] 位置情報を交換するゲーム その1
-* [[11th week]] ターンベースゲーム その2（サーバー）
-* [[12th week]] ターンベースゲーム その2（クライアント）
+* [[11th week]] ターンベースゲーム その2-1（node.js）
+* [[12th week]] ターンベースゲーム その2-2（node.js）
 * [[13th week]] 位置情報を交換するゲーム その2
 * [[extra]] JavaScript の練習
